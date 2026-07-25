@@ -7,8 +7,7 @@ services:
     volumes:
       - ./jellyfin-config:/config
       - ./jellyfin-cache:/cache
-      - ${MEDIA_PATH}/Movies:/Movies
-      - ${MEDIA_PATH}/TV:/TV
+      - ${MEDIA_PATH}:/Media
       # - ${MEDIA_PATH}/anime:/data/anime
       # - ${MEDIA_PATH}/music:/data/music
       # - ${MEDIA_PATH}/photos:/data/photos

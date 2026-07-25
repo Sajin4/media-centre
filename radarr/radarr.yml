@@ -8,8 +8,8 @@ services:
       - TZ=${TZ}
     volumes:
       - ./config:/config
-      - ${MEDIA_PATH}/Movies:/Movies
-      - ${DOWNLOAD_PATH}:/downloads
+      - ${MEDIA_PATH}:/Media
+      # - ${DOWNLOAD_PATH}:/downloads
     # ports:
       # - "7878:7878"
     restart: unless-stopped
